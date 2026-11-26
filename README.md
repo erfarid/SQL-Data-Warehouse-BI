@@ -179,4 +179,4 @@ Configure SQL Server Agent to execute the master SSIS package according to the r
 
 [GitHub Profile](https://github.com/erfarid)
 
-Reference implementation: [SQL Data Warehouse Project](https://github.com/Anikalfa/sql_data_warehouse_project).
+
