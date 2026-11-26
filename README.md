@@ -1,4 +1,4 @@
-# SQL Data Warehouse & Business 
+# SQL Data Warehouse & Business Intelligence
 
 **Repository Maintainer:** Md Farid
 
